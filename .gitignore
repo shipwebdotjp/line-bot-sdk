@@ -1,0 +1,48 @@
+# Ignore IDE/editor files
+/.idea/
+/.vscode/
+*.iml
+*.sublime-project
+*.sublime-workspace
+
+# Composer / PHP
+composer.lock
+composer.phar
+/vendor/
+.phpunit.result.cache
+
+# Project extras not needed when using this as a dependency
+/examples/
+/docs/
+/devtool/
+/line-bot-sdk-tiny/
+/tests/
+
+# GitHub metadata (if you don't want it in your working copy)
+/.github/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Node/npm
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Logs, caches and build output
+*.log
+.cache/
+coverage/
+build/
+tmp/
+temp/
+
+# Environment files
+.env
+.env.*
+
+# Ignore editor swap / backup files
+*~
+# End of .gitignore
